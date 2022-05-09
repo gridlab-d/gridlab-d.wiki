@@ -10,4 +10,6 @@ This document is a discussion/working list page for the expected features that w
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
+* Bug fixes
+  * # 1302 - Unit conversion bug with HELICS 
 * More TBD
