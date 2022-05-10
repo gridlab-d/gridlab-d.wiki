@@ -9,6 +9,7 @@ This document is a discussion/working list page for the expected features that w
 * Incorporation of common auto-build/CI processes
 * [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
 * [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259)
+* [#1287 - Create deltamode lockout for first QSTS timestep](https://github.com/gridlab-d/gridlab-d/issues/1287)
 * [HELICS 3.x support - #1279](https://github.com/gridlab-d/gridlab-d/issues/1279)
   * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) 
   * [#1299 - HELICS: Bug when commanding regulator taps from another federate](https://github.com/gridlab-d/gridlab-d/issues/1299)
@@ -16,7 +17,7 @@ This document is a discussion/working list page for the expected features that w
   * [#1241 - Utilize HELICS cpp98 library](https://github.com/gridlab-d/gridlab-d/issues/1241)
   * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230)
   * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209)
-* (powerflow) Fixed-point iterative powerflow solver approach
+* [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319)
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
@@ -26,6 +27,7 @@ This document is a discussion/working list page for the expected features that w
 * [CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
 * [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297)
 * [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155)
+* [#1123 - Water heater heat pump mode does not appear to properly follow set points](https://github.com/gridlab-d/gridlab-d/issues/1123)
 * [#1038 - Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038)
 * [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962)
 * [#907 interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
@@ -45,7 +47,5 @@ This document is a discussion/working list page for the expected features that w
   * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879)
   * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659)
   * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639)
-
-
 
 * More TBD
