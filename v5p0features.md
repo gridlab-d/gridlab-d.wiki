@@ -16,7 +16,7 @@ This document is a discussion/working list page for the expected features that w
   * [#1241 - Utilize HELICS cpp98 library](https://github.com/gridlab-d/gridlab-d/issues/1241)
   * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230)
   * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209)
-* [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319)
+* [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319) - 95% of the way done
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
