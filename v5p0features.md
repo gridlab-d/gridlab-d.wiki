@@ -37,7 +37,7 @@ This document is a discussion/working list page for the expected features that w
 * [#1101 - CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
 * [#1038 - Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038)
 * [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962)
-* [#907 interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
+* [#907 - interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
 * [#881 - Transition from daylight savings to standard time for US time zones](https://github.com/gridlab-d/gridlab-d/issues/881)
 * [#854 - Numerous compiler warning come out of newer version of gcc](https://github.com/gridlab-d/gridlab-d/issues/854)
 * [#725 - Troubleshooting source link goes to the wrong repository](https://github.com/gridlab-d/gridlab-d/issues/725)
