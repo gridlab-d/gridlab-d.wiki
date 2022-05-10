@@ -20,7 +20,7 @@ This document is a discussion/working list page for the expected features that w
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
-* `cmake`-based build process
+* `cmake`-based build process (started in features/1091)
   * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
   * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
 
