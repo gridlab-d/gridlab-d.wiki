@@ -4,6 +4,7 @@ This document is a discussion/working list page for the expected features that w
 
 # New Features
 * Incorporation of common auto-build/CI processes - Need to find an expert here at the Lab, both to see if it is helpful/relevant and how to implement it.
+* [#1343 - Add "all deltamode" type flag to generators module](https://github.com/gridlab-d/gridlab-d/issues/1343) - Frank
 * [#1339 - fault_check topology checking and enable_frequency_dependence need nuance](https://github.com/gridlab-d/gridlab-d/issues/1339) - Frank
 * [#1323 - Enable schedule/player transforms in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1323) - Frank
 * [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259) - Fred
@@ -23,29 +24,28 @@ This document is a discussion/working list page for the expected features that w
 * `cmake`-based build process (started in features/1091) - ???? Maybe Mark, maybe Mitch
   * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
   * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
+* Modernize tape module - Fred
+  * [#1336 - multi-property players do not work in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1336) - Fred
+  * [#907 - interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907) - Fred
 
 # Bug Fixes
-* [#1343 - Add "all deltamode" type flag to generators module](https://github.com/gridlab-d/gridlab-d/issues/1343)
-* [#1341 - SWING-bus with DER in islanded configuration may not report power correctly (deltamode)](https://github.com/gridlab-d/gridlab-d/issues/1341)
-* [#1336 - multi-property players do not work in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1336)
+* [#1341 - SWING-bus with DER in islanded configuration may not report power correctly (deltamode)](https://github.com/gridlab-d/gridlab-d/issues/1341) - Frank
 * [#1318 - inverter_dyn 1547 checks do not work for childed powerflow objects](https://github.com/gridlab-d/gridlab-d/issues/1318)
-* [#1315 - Update taxonomy feeder files for triplex_load devices](https://github.com/gridlab-d/gridlab-d/issues/1315)
-* [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297)
-* [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155)
-* [#1123 - Water heater heat pump mode does not appear to properly follow set points](https://github.com/gridlab-d/gridlab-d/issues/1123)
-* [#1104 - Autotest err and exc tests return pass when test model passes](https://github.com/gridlab-d/gridlab-d/issues/1104)
-* [#1101 - CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
-* [#1038 - Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038)
-* [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962)
-* [#907 - interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
-* [#881 - Transition from daylight savings to standard time for US time zones](https://github.com/gridlab-d/gridlab-d/issues/881)
-* [#854 - Numerous compiler warning come out of newer version of gcc](https://github.com/gridlab-d/gridlab-d/issues/854)
-* [#725 - Troubleshooting source link goes to the wrong repository](https://github.com/gridlab-d/gridlab-d/issues/725)
+* [#1315 - Update taxonomy feeder files for triplex_load devices](https://github.com/gridlab-d/gridlab-d/issues/1315) - Fred
+* [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297) - Fred
+* [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155) - Mitch
+* [#1123 - Water heater heat pump mode does not appear to properly follow set points](https://github.com/gridlab-d/gridlab-d/issues/1123) - Andy
+* [#1104 - Autotest err and exc tests return pass when test model passes](https://github.com/gridlab-d/gridlab-d/issues/1104) - Trevor
+* [#1038 - Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038) - Mitch (1091 may have some fixes that haven't been merged into develop)
+* [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962) - Trevor
+* [#881 - Transition from daylight savings to standard time for US time zones](https://github.com/gridlab-d/gridlab-d/issues/881) - Andy
+* [#854 - Numerous compiler warning come out of newer version of gcc](https://github.com/gridlab-d/gridlab-d/issues/854) - Mitch
+* [#725 - Troubleshooting source link goes to the wrong repository](https://github.com/gridlab-d/gridlab-d/issues/725) - Andy
 
 # Other
 * [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288)
-* [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822)
-* Deprecate MATLAB-link support
+* [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822) - Andy
+* Deprecate MATLAB-link support - Andy
   * [#1328 - MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
   * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217)
   * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168)
@@ -54,3 +54,4 @@ This document is a discussion/working list page for the expected features that w
   * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879)
   * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659)
   * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639)
+* Deprecate PowerWorld support
