@@ -3,24 +3,24 @@
 This document is a discussion/working list page for the expected features that will be part of the v5.0 (Ostrander) release of GridLAB-D.
 
 # New Features
-* Incorporation of common auto-build/CI processes
-* [#1339 - fault_check topology checking and enable_frequency_dependence need nuance](https://github.com/gridlab-d/gridlab-d/issues/1339)
-* [#1323 - Enable schedule/player transforms in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1323)
-* [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259)
-* [#1287 - Create deltamode lockout for first QSTS timestep](https://github.com/gridlab-d/gridlab-d/issues/1287)
-* [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
-* [#1279 - HELICS 3.x support](https://github.com/gridlab-d/gridlab-d/issues/1279)
-  * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) 
-  * [#1299 - HELICS: Bug when commanding regulator taps from another federate](https://github.com/gridlab-d/gridlab-d/issues/1299)
-  * [#1253 - Add better error message when period set < 1s](https://github.com/gridlab-d/gridlab-d/issues/1253)
-  * [#1241 - Utilize HELICS cpp98 library](https://github.com/gridlab-d/gridlab-d/issues/1241)
-  * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230)
-  * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209)
-* [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319) - 95% of the way done
+* Incorporation of common auto-build/CI processes - Need to find an expert here at the Lab, both to see if it is helpful/relevant and how to implement it.
+* [#1339 - fault_check topology checking and enable_frequency_dependence need nuance](https://github.com/gridlab-d/gridlab-d/issues/1339) - Frank
+* [#1323 - Enable schedule/player transforms in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1323) - Frank
+* [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259) - Fred
+* [#1287 - Create deltamode lockout for first QSTS timestep](https://github.com/gridlab-d/gridlab-d/issues/1287) - Frank
+* [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175) - Andy
+* [#1279 - HELICS 3.x support](https://github.com/gridlab-d/gridlab-d/issues/1279) - Andy
+  * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) - Andy
+  * [#1299 - HELICS: Bug when commanding regulator taps from another federate](https://github.com/gridlab-d/gridlab-d/issues/1299) - Andy
+  * [#1253 - Add better error message when period set < 1s](https://github.com/gridlab-d/gridlab-d/issues/1253) - Andy
+  * [#1241 - Utilize HELICS cpp98 library](https://github.com/gridlab-d/gridlab-d/issues/1241) - Andy
+  * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230) - Andy
+  * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209) - Andy
+* [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319) - 95% of the way done. - Frank
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
-* `cmake`-based build process (started in features/1091)
+* `cmake`-based build process (started in features/1091) - ???? Maybe Mark, maybe Mitch
   * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
   * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
 
