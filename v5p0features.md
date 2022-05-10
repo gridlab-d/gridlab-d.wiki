@@ -3,13 +3,12 @@
 This document is a discussion/working list page for the expected features that will be part of the v5.0 (Ostrander) release of GridLAB-D.
 
 # New Features
-* `cmake`-based build process
-  * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
-  * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
 * Incorporation of common auto-build/CI processes
-* [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
+* [#1339 - fault_check topology checking and enable_frequency_dependence need nuance](https://github.com/gridlab-d/gridlab-d/issues/1339)
+* [#1323 - Enable schedule/player transforms in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1323)
 * [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259)
 * [#1287 - Create deltamode lockout for first QSTS timestep](https://github.com/gridlab-d/gridlab-d/issues/1287)
+* [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
 * [HELICS 3.x support - #1279](https://github.com/gridlab-d/gridlab-d/issues/1279)
   * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) 
   * [#1299 - HELICS: Bug when commanding regulator taps from another federate](https://github.com/gridlab-d/gridlab-d/issues/1299)
@@ -21,13 +20,21 @@ This document is a discussion/working list page for the expected features that w
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
+* `cmake`-based build process
+  * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
+  * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
 
 # Bug Fixes
-* [Autotest err and exc tests return pass when test model passes](https://github.com/gridlab-d/gridlab-d/issues/1104)
-* [CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
+* [#1343 - Add "all deltamode" type flag to generators module](https://github.com/gridlab-d/gridlab-d/issues/1343)
+* [#1341 - SWING-bus with DER in islanded configuration may not report power correctly (deltamode)](https://github.com/gridlab-d/gridlab-d/issues/1341)
+* [#1336 - multi-property players do not work in deltamode](https://github.com/gridlab-d/gridlab-d/issues/1336)
+* [#1318 - inverter_dyn 1547 checks do not work for childed powerflow objects](https://github.com/gridlab-d/gridlab-d/issues/1318)
+* [#1315 - Update taxonomy feeder files for triplex_load devices](https://github.com/gridlab-d/gridlab-d/issues/1315)
 * [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297)
 * [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155)
 * [#1123 - Water heater heat pump mode does not appear to properly follow set points](https://github.com/gridlab-d/gridlab-d/issues/1123)
+* [#1104 - Autotest err and exc tests return pass when test model passes](https://github.com/gridlab-d/gridlab-d/issues/1104)
+* [#1101 - CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
 * [#1038 - Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038)
 * [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962)
 * [#907 interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
@@ -39,7 +46,7 @@ This document is a discussion/working list page for the expected features that w
 * [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288)
 * [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822)
 * Deprecate MATLAB-link support
-  * [MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
+  * [#1328 - MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
   * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217)
   * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168)
   * [#984 - Enable cmex support for matlab](https://github.com/gridlab-d/gridlab-d/issues/984)
