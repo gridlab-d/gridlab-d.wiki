@@ -54,5 +54,3 @@ This document is a discussion/working list page for the expected features that w
   * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879)
   * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659)
   * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639)
-
-* More TBD
