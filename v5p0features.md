@@ -9,7 +9,7 @@ This document is a discussion/working list page for the expected features that w
 * [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259)
 * [#1287 - Create deltamode lockout for first QSTS timestep](https://github.com/gridlab-d/gridlab-d/issues/1287)
 * [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
-* [HELICS 3.x support - #1279](https://github.com/gridlab-d/gridlab-d/issues/1279)
+* [#1279 - HELICS 3.x support](https://github.com/gridlab-d/gridlab-d/issues/1279)
   * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) 
   * [#1299 - HELICS: Bug when commanding regulator taps from another federate](https://github.com/gridlab-d/gridlab-d/issues/1299)
   * [#1253 - Add better error message when period set < 1s](https://github.com/gridlab-d/gridlab-d/issues/1253)
