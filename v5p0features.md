@@ -2,14 +2,43 @@
 # Overview
 This document is a discussion/working list page for the expected features that will be part of the v5.0 (Ostrander) release of GridLAB-D.
 
-# Potential Features
+# New Features
 * `cmake`-based build process
 * Incorporation of common auto-build/CI processes
-* HELICS 3.x support
+* [#1175 - Implement multi-layer water heater model](https://github.com/gridlab-d/gridlab-d/issues/1175)
+* [#1259 - Add NSRDB PSM support for weather data](https://github.com/gridlab-d/gridlab-d/issues/1259)
+* [HELICS 3.x support - #1279](https://github.com/gridlab-d/gridlab-d/issues/1279)
+  * [#1302 - Unit conversion bug with HELICS integration](https://github.com/gridlab-d/gridlab-d/issues/1302) 
+  * [#1253 - Add better error message when period set < 1s](https://github.com/gridlab-d/gridlab-d/issues/1253)
+  * [#1241 - Utilize HELICS cpp98 library](https://github.com/gridlab-d/gridlab-d/issues/1241)
+  * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230)
+  * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209)
 * (powerflow) Fixed-point iterative powerflow solver approach
   * Updated fault inducing/`eventgen` process
   * Updated fault current calculations
   * Updated simple protective devices
-* Bug fixes
-  * # 1302 - Unit conversion bug with HELICS 
+
+# Bug Fixes
+* [Autotest err and exc tests return pass when test model passes](https://github.com/gridlab-d/gridlab-d/issues/1104)
+* [CSV Reader does not support multi-year runs](https://github.com/gridlab-d/gridlab-d/issues/1101)
+* [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297)
+* [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155)
+* [Fix C/C++ Warnings during build](https://github.com/gridlab-d/gridlab-d/issues/1038)
+* [#962 - Support Mac OS Line Endings](https://github.com/gridlab-d/gridlab-d/issues/962)
+* [#907 interval < -1 causes recorder to hang](https://github.com/gridlab-d/gridlab-d/issues/907)
+
+# Other
+* [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288)
+* Deprecate MATLAB-link support
+  * [MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
+  * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217)
+  * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168)
+  * [#984 - Enable cmex support for matlab](https://github.com/gridlab-d/gridlab-d/issues/984)
+  * [#909 - enable glxmatlab in release](https://github.com/gridlab-d/gridlab-d/issues/909)
+  * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879)
+  * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659)
+  * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639)
+
+
+
 * More TBD
