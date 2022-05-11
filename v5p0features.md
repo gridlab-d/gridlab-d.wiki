@@ -18,9 +18,9 @@ This document is a discussion/working list page for the expected features that w
   * [#1230 - Add GridAPP-D message format translation to helics_msg](https://github.com/gridlab-d/gridlab-d/issues/1230) - Andy
   * [#1209 - HELICS-GLD - Enable the ability to swap between QSTS and deltamode](https://github.com/gridlab-d/gridlab-d/issues/1209) - Andy
 * [#1319 - Implement fixed-point current-injection powerflow solver](https://github.com/gridlab-d/gridlab-d/issues/1319) - 95% of the way done. - Frank
-  * [#1347 - Updated fault inducing/`eventgen` process](https://github.com/gridlab-d/gridlab-d/issues/1347)
-  * [#1348 - Updated fault current calculations](https://github.com/gridlab-d/gridlab-d/issues/1348)
-  * [#1349 - Updated simple protective devices](https://github.com/gridlab-d/gridlab-d/issues/1349)
+  * [#1347 - Updated fault inducing/`eventgen` process](https://github.com/gridlab-d/gridlab-d/issues/1347) - Frank
+  * [#1348 - Updated fault current calculations](https://github.com/gridlab-d/gridlab-d/issues/1348) - Frank
+  * [#1349 - Updated simple protective devices](https://github.com/gridlab-d/gridlab-d/issues/1349) - Frank
 * `cmake`-based build process (started in features/1091) - ???? Maybe Mark, maybe Mitch
   * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
   * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
