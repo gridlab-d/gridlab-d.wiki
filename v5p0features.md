@@ -46,7 +46,7 @@ This document is a discussion/working list page for the expected features that w
 * [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288) - Trevor
 * [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822) - Andy
 * [#1351 - Deprecate MATLAB-link support](https://github.com/gridlab-d/gridlab-d/issues/1351) - Andy
-  * [#1328 - MATLAB_link] - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328) - Andy
+  * [#1328 - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328) - Andy
   * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217) - Andy
   * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168) - Andy
   * [#984 - Enable cmex support for matlab](https://github.com/gridlab-d/gridlab-d/issues/984) - Andy
