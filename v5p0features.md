@@ -21,7 +21,7 @@ This document is a discussion/working list page for the expected features that w
   * [#1347 - Updated fault inducing/`eventgen` process](https://github.com/gridlab-d/gridlab-d/issues/1347) - Frank
   * [#1348 - Updated fault current calculations](https://github.com/gridlab-d/gridlab-d/issues/1348) - Frank
   * [#1349 - Updated simple protective devices](https://github.com/gridlab-d/gridlab-d/issues/1349) - Frank
-* `cmake`-based build process (started in features/1091) - ???? Maybe Mark, maybe Mitch
+* [`cmake`-based build process, started in features/1091](https://github.com/gridlab-d/gridlab-d/issues/1174) - ???? Maybe Mark, maybe Mitch
   * [#905 - autoconf.ac update to better support mysql](https://github.com/gridlab-d/gridlab-d/issues/905)
   * [#361 - Standardize tree for automake platform](https://github.com/gridlab-d/gridlab-d/issues/361)
 * Modernize tape module - Fred
