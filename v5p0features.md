@@ -30,7 +30,7 @@ This document is a discussion/working list page for the expected features that w
 
 # Bug Fixes
 * [#1341 - SWING-bus with DER in islanded configuration may not report power correctly (deltamode)](https://github.com/gridlab-d/gridlab-d/issues/1341) - Frank
-* [#1318 - inverter_dyn 1547 checks do not work for childed powerflow objects](https://github.com/gridlab-d/gridlab-d/issues/1318)
+* [#1318 - inverter_dyn 1547 checks do not work for childed powerflow objects](https://github.com/gridlab-d/gridlab-d/issues/1318) - Frank
 * [#1315 - Update taxonomy feeder files for triplex_load devices](https://github.com/gridlab-d/gridlab-d/issues/1315) - Fred
 * [#1297 - Incorrect compare tests in gldcore/compare.c](https://github.com/gridlab-d/gridlab-d/issues/1297) - Fred
 * [#1155 - Wind speed unit conversion may be wrong](https://github.com/gridlab-d/gridlab-d/issues/1155) - Mitch
