@@ -43,7 +43,7 @@ This document is a discussion/working list page for the expected features that w
 * [#725 - Troubleshooting source link goes to the wrong repository](https://github.com/gridlab-d/gridlab-d/issues/725) - Andy
 
 # Other
-* [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288)
+* [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288) - Trevor
 * [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822) - Andy
 * Deprecate MATLAB-link support - Andy
   * [#1328 - MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
