@@ -45,13 +45,13 @@ This document is a discussion/working list page for the expected features that w
 # Other
 * [#1288 - Remove deprecated properties](https://github.com/gridlab-d/gridlab-d/issues/1288) - Trevor
 * [#822 - Merge misc small fixes from ticket 697 to 3.1](https://github.com/gridlab-d/gridlab-d/issues/822) - Andy
-* Deprecate MATLAB-link support - Andy
-  * [#1328 - MATLAB_link - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328)
-  * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217)
-  * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168)
-  * [#984 - Enable cmex support for matlab](https://github.com/gridlab-d/gridlab-d/issues/984)
-  * [#909 - enable glxmatlab in release](https://github.com/gridlab-d/gridlab-d/issues/909)
-  * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879)
-  * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659)
-  * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639)
+* [#1351 - Deprecate MATLAB-link support](https://github.com/gridlab-d/gridlab-d/issues/1351) - Andy
+  * [#1328 - MATLAB_link] - Add check for semi-colon on "non-needed" properties to help debug](https://github.com/gridlab-d/gridlab-d/issues/1328) - Andy
+  * [#1217 - MATLAB Link: double_array functionality](https://github.com/gridlab-d/gridlab-d/issues/1217) - Andy
+  * [#1168 - MATLAB R2018a does not appear to work with GridLAB-D](https://github.com/gridlab-d/gridlab-d/issues/1168) - Andy
+  * [#984 - Enable cmex support for matlab](https://github.com/gridlab-d/gridlab-d/issues/984) - Andy
+  * [#909 - enable glxmatlab in release](https://github.com/gridlab-d/gridlab-d/issues/909) - Andy
+  * [#879 - Autoconf mangling MATLAB configuration on MacOSX](https://github.com/gridlab-d/gridlab-d/issues/879) - Andy
+  * [#659 - Suggested Matlab link upgrades](https://github.com/gridlab-d/gridlab-d/issues/659) - Andy
+  * [#639 - Matlab link does not respect global access control when importing values](https://github.com/gridlab-d/gridlab-d/issues/639) - Andy
 
